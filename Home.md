@@ -1,4 +1,4 @@
-### Seja bem-vindo(a) à Wiki do projeto de Desenvolvimento de Sistemas I!
+### Seja bem-vindo(a) à Wiki do projeto de Desenvolvimento de Sistemas II!
 ### Projeto: PieceMaker
 * Alunos: Giovanna Micher Santana, Gustavo Augusto Alves Pivatto, Isabela Abreu Comelli, Lucas Gargalhone Antunes Correa e Pedro Henrique Wege Barbosa.
 * TIA: 32222688, 32223935, 32212161, 32213387.
