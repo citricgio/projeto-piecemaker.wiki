@@ -1,8 +1,9 @@
 ### Seja bem-vindo(a) à Wiki do projeto de Desenvolvimento de Sistemas II!
 ### Projeto: PieceMaker
+
 * Alunos: Giovanna Micher Santana, Gustavo Augusto Alves Pivatto, Isabela Abreu Comelli, Lucas Gargalhone Antunes Correa e Pedro Henrique Wege Barbosa.
-* TIA: 32222688, 32223935, 32212161, 32213387.
-* E-mail: [32222688@mackenzista.com.br](mailto:32222688@mackenzista.com.br), [32223935@mackenzista.com.br](mailto:32223935@mackenzista.com.br), [32212161@mackenzista.com.br](mailto:32212161@mackenzista.com.br) e [32213387@mackenzista.com.br](mailto:32213387@mackenzista.com.br)
+* TIA: 32222688, 32223935, 32212161, 32221924 e 32213387.
+* E-mail: 32222688@mackenzista.com.br, 32223935@mackenzista.com.br, 32212161@mackenzista.com.br, 32221924@mackenzista.com.br e 32213387@mackenzista.com.br
 
 ### Cenário de negócio/Concepção:
 1. O problema ou oportunidade percebida;
