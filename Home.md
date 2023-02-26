@@ -42,18 +42,18 @@ Criar publicações demonstrativas (de móveis criados anteriormente para o clie
 
 2. Descrever os casos de uso de forma resumida;
 
-Poder se cadastrar e logar no sistema: para poder utilizar o sistema, o usuário deve se cadastrar no sistema com suas credenciais e escolher que tipo de conta deseja, Cliente ou Empresa. 
+* Poder se cadastrar e logar no sistema: para poder utilizar o sistema, o usuário deve se cadastrar no sistema com suas credenciais e escolher que tipo de conta deseja, Cliente ou Empresa. 
 
-Poder criar uma publicação para requisitar um móvel: o cliente deve explicar sua necessidade em forma de uma publicação, incluindo informações como tamanho, cor, material e orçamento limite.
+* Poder criar uma publicação para requisitar um móvel: o cliente deve explicar sua necessidade em forma de uma publicação, incluindo informações como tamanho, cor, material e orçamento limite.
 
-Aceitar orçamentos e designs propostos pelas empresas: o usuário vai ter uma aba de propostas enviadas pelas empresas. Dessa aba, o usuário vai conseguir visualizar todas as propostas enviadas pelas empresas, de acordo com a publicação criada pelo usuário;
+* Aceitar orçamentos e designs propostos pelas empresas: o usuário vai ter uma aba de propostas enviadas pelas empresas. Dessa aba, o usuário vai conseguir visualizar todas as propostas enviadas pelas empresas, de acordo com a publicação criada pelo usuário;
 
-Comunicar por chat com as empresas: o usuário pode acessar a aba de chat para iniciar ou continuar uma conversação com empresas para facilitar na hora de chegar a um acordo.
+* Comunicar por chat com as empresas: o usuário pode acessar a aba de chat para iniciar ou continuar uma conversação com empresas para facilitar na hora de chegar a um acordo.
 
-Visualizar os pedidos publicados pelos clientes: a empresa vai ter uma aba onde vai poder visualizar os pedidos dos clientes, assim pode escolher para qual pedido enviará uma proposta.
+* Visualizar os pedidos publicados pelos clientes: a empresa vai ter uma aba onde vai poder visualizar os pedidos dos clientes, assim pode escolher para qual pedido enviará uma proposta.
 
-Enviar orçamentos para os clientes de acordo com o projeto: a empresa pode realizar um design baseado no pedido do cliente, estipular um valor para o projeto e enviar na aba de propostas de acordo com a publicação criada pelo usuário.
+* Enviar orçamentos para os clientes de acordo com o projeto: a empresa pode realizar um design baseado no pedido do cliente, estipular um valor para o projeto e enviar na aba de propostas de acordo com a publicação criada pelo usuário.
 
-Criar publicações demonstrativas (de móveis criados anteriormente para o cliente conhecer melhor a qualidade): a empresa tem a possibilidade de publicar pedidos já concluídos em seu perfil, para que os clientes tenham conhecimento sobre o padrão de qualidade da empresa.
+* Criar publicações demonstrativas (de móveis criados anteriormente para o cliente conhecer melhor a qualidade): a empresa tem a possibilidade de publicar pedidos já concluídos em seu perfil, para que os clientes tenham conhecimento sobre o padrão de qualidade da empresa.
 
 
