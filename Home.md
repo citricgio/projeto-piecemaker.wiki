@@ -59,6 +59,7 @@ O ator Empresa deve:
 * Criar publicações demonstrativas (de móveis criados anteriormente para o cliente conhecer melhor a qualidade): a empresa tem a possibilidade de publicar pedidos já concluídos em seu perfil, para que os clientes tenham conhecimento sobre o padrão de qualidade da empresa.
 
 3. Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;
+https://docs.google.com/spreadsheets/d/14KUWxSe5c-YaqwYq4akYFOQjmokg8KOYuzmnVjbA_wU/edit?usp=sharing
 
 4. Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.
 ![Diagrama de caso de uso - PieceMaker](https://user-images.githubusercontent.com/111765178/221439790-42cf2d70-0509-4101-aa6e-0799f71f626f.png)
