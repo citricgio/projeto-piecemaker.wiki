@@ -30,16 +30,16 @@ Rapidez, segurança (tanto para os usuários quanto para as empresas), usabilida
 1. Identificar casos de uso de negócio por ator(cumprir metas do usuário);
 
 O ator Cliente deve:
-Poder se cadastrar e logar no sistema;
-Poder criar uma publicação para requisitar um móvel;
-Aceitar orçamentos e designs propostos pelas empresas;
-Comunicar por chat com as empresas.
+* Poder se cadastrar e logar no sistema;
+* Poder criar uma publicação para requisitar um móvel;
+* Aceitar orçamentos e designs propostos pelas empresas;
+* Comunicar por chat com as empresas.
 
 O ator Empresa deve:
-Poder se cadastrar e logar no sistema da mesma forma que o cliente;
-Visualizar os pedidos publicados pelos clientes;
-Enviar orçamentos para os clientes de acordo com o projeto;
-Criar publicações demonstrativas (de móveis criados anteriormente para o cliente conhecer melhor a qualidade).
+* Poder se cadastrar e logar no sistema da mesma forma que o cliente;
+* Visualizar os pedidos publicados pelos clientes;
+* Enviar orçamentos para os clientes de acordo com o projeto;
+* Criar publicações demonstrativas (de móveis criados anteriormente para o cliente conhecer melhor a qualidade).
 
 2. Descrever os casos de uso de forma resumida;
 
