@@ -28,6 +28,7 @@ Rapidez, segurança (tanto para os usuários quanto para as empresas), usabilida
 
 ### Modelo de Caso de Uso:
 1. Identificar casos de uso de negócio por ator(cumprir metas do usuário);
+
 O ator Cliente deve:
 Poder se cadastrar e logar no sistema;
 Poder criar uma publicação para requisitar um móvel;
