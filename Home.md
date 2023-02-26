@@ -1,0 +1,59 @@
+Projeto: PieceMaker
+Alunos: Giovanna Micher Santana, Gustavo Augusto Alves Pivatto, Isabela Abreu Comelli, Lucas Gargalhone Antunes Correa e Pedro Henrique Wege Barbosa.
+TIA: 32222688, 32223935, 32212161, 32213387.
+E-mail: [32222688@mackenzista.com.br](mailto:32222688@mackenzista.com.br), [32223935@mackenzista.com.br](mailto:32223935@mackenzista.com.br), [32212161@mackenzista.com.br](mailto:32212161@mackenzista.com.br) e [32213387@mackenzista.com.br](mailto:32213387@mackenzista.com.br)
+
+Cenário de negócio/Concepção:
+1. O problema ou oportunidade percebida;
+A oportunidade percebida foi a dificuldade de encontrar uma empresa de móveis planejados com o melhor orçamento e qualidade de produto, sem sair de casa.
+
+
+2. A razão ou justificativa para esta demanda;
+No cenário atual, o cliente precisa procurar cada empresa disponível no mercado de móveis planejados para negociar e chegar a um acordo. Isso exige tempo e possivelmente deslocamento, com o nosso serviço, o cliente pode receber propostas de acordo com sua necessidade diretamente por uma plataforma, sem sair de casa.
+
+
+3. A descrição sucinta do produto de software que será produzido;
+O software consiste de um aplicativo que clientes e empresas de móveis planejados se cadastram. O cliente pode realizar uma publicação descrevendo sua necessidade de móvel planejado, por exemplo: “necessito de um projeto contendo armários suspensos, guarda-roupa com portas de correr e mesa, todos de cor branca, para um quarto 3mx3m”. Com isso, as empresas fornecem propostas com modelos de design e orçamentos de maneira privada para que apenas o cliente tenha acesso. 
+Dessa forma, cada empresa não consegue analisar as propostas enviadas pelos seus concorrentes. Assim, o cliente escolhe a opção que lhe é agradável, considerando critérios financeiros e de qualidade, e fecha um negócio. Além disso, as empresas podem publicar pedidos realizados anteriormente para que os clientes possam conhecer melhor os serviços fornecidos e eventualmente efetuar uma compra.
+
+
+4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto;
+Os principais clientes para o sistema vão desde de pessoas que estão planejando e construindo sua casa, até pessoas que só querem reformar seus cômodos com móveis específicos.
+
+
+5. Identifique os principais critérios de qualidade para o produto.
+Rapidez, segurança (tanto para os usuários quanto para as empresas), usabilidade e confiabilidade.
+
+
+Modelo de Caso de Uso:
+
+1. Identificar casos de uso de negócio por ator(cumprir metas do usuário);
+O ator Cliente deve:
+Poder se cadastrar e logar no sistema;
+Poder criar uma publicação para requisitar um móvel;
+Aceitar orçamentos e designs propostos pelas empresas;
+Comunicar por chat com as empresas.
+
+O ator Empresa deve:
+Poder se cadastrar e logar no sistema da mesma forma que o cliente;
+Visualizar os pedidos publicados pelos clientes;
+Enviar orçamentos para os clientes de acordo com o projeto;
+Criar publicações demonstrativas (de móveis criados anteriormente para o cliente conhecer melhor a qualidade).
+
+2. Descrever os casos de uso de forma resumida;
+
+Poder se cadastrar e logar no sistema: para poder utilizar o sistema, o usuário deve se cadastrar no sistema com suas credenciais e escolher que tipo de conta deseja, Cliente ou Empresa. 
+
+Poder criar uma publicação para requisitar um móvel: o cliente deve explicar sua necessidade em forma de uma publicação, incluindo informações como tamanho, cor, material e orçamento limite.
+
+Aceitar orçamentos e designs propostos pelas empresas: o usuário vai ter uma aba de propostas enviadas pelas empresas. Dessa aba, o usuário vai conseguir visualizar todas as propostas enviadas pelas empresas, de acordo com a publicação criada pelo usuário;
+
+Comunicar por chat com as empresas: o usuário pode acessar a aba de chat para iniciar ou continuar uma conversação com empresas para facilitar na hora de chegar a um acordo.
+
+Visualizar os pedidos publicados pelos clientes: a empresa vai ter uma aba onde vai poder visualizar os pedidos dos clientes, assim pode escolher para qual pedido enviará uma proposta.
+
+Enviar orçamentos para os clientes de acordo com o projeto: a empresa pode realizar um design baseado no pedido do cliente, estipular um valor para o projeto e enviar na aba de propostas de acordo com a publicação criada pelo usuário.
+
+Criar publicações demonstrativas (de móveis criados anteriormente para o cliente conhecer melhor a qualidade): a empresa tem a possibilidade de publicar pedidos já concluídos em seu perfil, para que os clientes tenham conhecimento sobre o padrão de qualidade da empresa.
+
+
