@@ -71,7 +71,7 @@ https://docs.google.com/spreadsheets/d/14KUWxSe5c-YaqwYq4akYFOQjmokg8KOYuzmnVjbA
 
 3. Descreva como a modelagem foi realizada. Por exemplo, quais partes foram definidas usando padrões de análise e quais modificações foram realizadas; quais partes foram descritas tendo como base os casos de uso, etc.;
 
-Para modelar esse diagrama de domínio, utilizamos o padrão de análise do E-commerce (Carrinho de compras). As partes definidas utilizando esse padrão foram: Perfil, Orçamento, Pedido e Cliente. Introduzimos nesse diagrama a "Publicação", na qual as empresas podem postar na plataforma seus móveis para os clientes verem, mudamos o nome da classe "Fatura" para Orçamento e a classe "Empresa" também foi adicionada. Todas as partes foram descritas tendo como base os casos de usos, exceto o caso de "Comunicar por chat", que não foi representado no diagrama.
+Para modelar esse diagrama de domínio, utilizamos o padrão de análise do E-commerce (Carrinho de compras). As partes definidas utilizando esse padrão foram: Perfil, Orçamento, Pedido e Cliente. Introduzimos nesse diagrama a "Publicação", na qual as empresas podem postar na plataforma seus móveis para os clientes verem, mudamos o nome da classe "Fatura" para "Orçamento" e a classe "Empresa" também foi adicionada. Todas as partes foram descritas tendo como base os casos de usos, exceto o caso de "Comunicar por chat", que não foi representado no diagrama.
 
 ### Prototipação:
 
