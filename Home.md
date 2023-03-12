@@ -64,4 +64,16 @@ https://docs.google.com/spreadsheets/d/14KUWxSe5c-YaqwYq4akYFOQjmokg8KOYuzmnVjbA
 4. Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.
 ![Diagrama de caso de uso - PieceMaker](https://user-images.githubusercontent.com/111765178/221439790-42cf2d70-0509-4101-aa6e-0799f71f626f.png)
 
+### Modelo de Domínio:
+
+1. Realize a modelagem de domínio para o projeto;
+![Diagrama de Projeto DS (2)](https://user-images.githubusercontent.com/111765178/224580423-9245e894-0c71-444e-a36d-e5b794ef8bd0.png)
+
+3. Descreva como a modelagem foi realizada. Por exemplo, quais partes foram definidas usando padrões de análise e quais modificações foram realizadas; quais partes foram descritas tendo como base os casos de uso, etc.;
+
+Para modelar esse Diagrama de domínio, utilizamos o padrão de analise do E-commerce (Carrinho de compras). As partes definidas utilizando os tais padrões foram: Perfil, Orçamento, Pedido e Cliente. Introduzimos nesse diagrama a "Publicação", onde as empresas podem postar na plataforma seus móveis para os clientes verem e mudamos o nome da classe "Fatura" para Orçamento. A classe Empresa também foi adicionada e não temos uma classe Carrinho. Todas as partes foram descritas tendo como base os casos de usos, exceto "Comunicar por chat" e  "Cadastrar e Logar".
+
+### Prototipação:
+
+4. Na Wiki do projeto apresentem imagens das telas e descrevam quais seus principais elementos e os seus objetivos. Vocês podem enviar o link interativo do protótipo.
 
