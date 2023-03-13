@@ -71,9 +71,15 @@ https://docs.google.com/spreadsheets/d/14KUWxSe5c-YaqwYq4akYFOQjmokg8KOYuzmnVjbA
 
 3. Descreva como a modelagem foi realizada. Por exemplo, quais partes foram definidas usando padrões de análise e quais modificações foram realizadas; quais partes foram descritas tendo como base os casos de uso, etc.;
 
-Para modelar esse diagrama de domínio, utilizamos o padrão de análise do E-commerce (Carrinho de compras). As partes definidas utilizando esse padrão foram: Perfil, Orçamento, Pedido e Cliente. Introduzimos nesse diagrama a "Publicação", na qual as empresas podem postar na plataforma seus móveis para os clientes verem, mudamos o nome da classe "Fatura" para "Orçamento" e a classe "Empresa" também foi adicionada. Todas as partes foram descritas tendo como base os casos de usos, exceto o caso de "Comunicar por chat", que não foi representado no diagrama.
+Para modelar esse diagrama de domínio, utilizamos o padrão de análise do E-commerce (Carrinho de compras). As partes definidas utilizando esse padrão foram: Perfil, Orçamento, Pedido e Cliente. Introduzimos nesse diagrama a "Publicação", na qual as empresas podem postar na plataforma seus móveis para os clientes verem, mudamos o nome da classe "Fatura" para "Orçamento" e a classe "Empresa" também foi adicionada. Todas as partes foram descritas tendo como base os casos de uso, exceto o caso de "Comunicar por chat", que não foi representado no diagrama.
 
 ### Prototipação:
 
 4. Na Wiki do projeto apresentem imagens das telas e descrevam quais seus principais elementos e os seus objetivos. Vocês podem enviar o link interativo do protótipo.
+![Login](https://user-images.githubusercontent.com/111765178/224583635-80bd41cc-0eec-4edc-bcca-e62fcde9508a.png)
+![Home feed](https://user-images.githubusercontent.com/111765178/224583646-068a3e35-16e8-4175-aa91-e4ba62264614.png)
+![Chat](https://user-images.githubusercontent.com/111765178/224583680-c4bae4a4-fe8f-4814-aff3-fbdcd09866e1.png)
+![Publicação](https://user-images.githubusercontent.com/111765178/224583688-b70e77f2-951e-4206-b73b-f72dc967cc34.png)
+![Propostas](https://user-images.githubusercontent.com/111765178/224583694-f4303ca9-eda6-48fc-b651-f31a06e70c3e.png)
+![Perfil](https://user-images.githubusercontent.com/111765178/224583703-9928f7a6-eb87-4cc5-b20b-170b9caccba0.png)
 
