@@ -77,4 +77,5 @@ Para modelar esse diagrama de domínio, utilizamos o padrão de análise do E-co
 
 4. Na Wiki do projeto apresentem imagens das telas e descrevam quais seus principais elementos e os seus objetivos. Vocês podem enviar o link interativo do protótipo.
 
-![Projeto PieceMaker](https://user-images.githubusercontent.com/111765178/224584410-544ff9d1-aff2-472b-a834-522d8ff030dd.png)
+![Projeto PieceMaker](https://user-images.githubusercontent.com/111765178/224584493-4825f9c3-3782-448c-bba0-63ae92ffa0c9.png)
+
