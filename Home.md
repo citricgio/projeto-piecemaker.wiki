@@ -76,6 +76,7 @@ Para modelar esse diagrama de domínio, utilizamos o padrão de análise do E-co
 ### Prototipação:
 
 4. Na Wiki do projeto apresentem imagens das telas e descrevam quais seus principais elementos e os seus objetivos. Vocês podem enviar o link interativo do protótipo.
+
 ![Login](https://user-images.githubusercontent.com/111765178/224583635-80bd41cc-0eec-4edc-bcca-e62fcde9508a.png)
 ![Home feed](https://user-images.githubusercontent.com/111765178/224583646-068a3e35-16e8-4175-aa91-e4ba62264614.png)
 ![Chat](https://user-images.githubusercontent.com/111765178/224583680-c4bae4a4-fe8f-4814-aff3-fbdcd09866e1.png)
