@@ -79,7 +79,7 @@ Para modelar esse diagrama de domínio, utilizamos o padrão de análise do E-co
 
 A primeira tela se refere ao login e cadastro, nela o usuário (cliente ou empresa) pode se autenticar na plataforma. Em seguida, o usuário tem acesso à homepage que consta a timeline com publicações de empresas, podendo curtir, comentar ou salvar as publicações. Há também o chat, que o cliente utiliza para conversar com as empresas e vice-versa. No recurso inferior central do app, o usuário pode criar uma publicação, sendo um pedido (no caso do cliente) ou uma publicação demonstrativa (no caso da empresa). Em seguida, o cliente tem acesso às propostas das empresas, podendo aceitar alguma de seu interesse ou recusar. Por fim, há a tela com o perfil do usuário, em que ele pode editar suas informações e visualizar suas publicações.
 
-Link interativo do protótipo: https://www.figma.com/proto/VnJaysTcPtjBHRgD5vQ6m1/Projeto-PieceMaker?node-id=6%3A564&scaling=scale-down&page-id=0%3A1&starting-point-node-id=4%3A325
+Link interativo do protótipo: https://www.figma.com/proto/VnJaysTcPtjBHRgD5vQ6m1/Projeto-PieceMaker?node-id=4%3A325&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=4%3A325
 
 ![Projeto PieceMaker](https://user-images.githubusercontent.com/111765178/224584493-4825f9c3-3782-448c-bba0-63ae92ffa0c9.png)
 
