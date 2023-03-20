@@ -83,3 +83,6 @@ Link interativo do protótipo: https://www.figma.com/proto/VnJaysTcPtjBHRgD5vQ6m
 
 ![Projeto PieceMaker](https://user-images.githubusercontent.com/111765178/224584493-4825f9c3-3782-448c-bba0-63ae92ffa0c9.png)
 
+### TG3 - Levantamento e especificação de requisitos
+https://docs.google.com/document/d/1Haaa3cJxHq-_sVXgfMnXWeL-2KTH-RcmLFLfG4W0cxA/edit?usp=sharing
+
