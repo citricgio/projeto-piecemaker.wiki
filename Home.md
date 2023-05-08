@@ -86,3 +86,5 @@ Link interativo do protótipo: https://www.figma.com/proto/VnJaysTcPtjBHRgD5vQ6m
 ### TG3 - Levantamento e especificação de requisitos
 https://docs.google.com/document/d/1Haaa3cJxHq-_sVXgfMnXWeL-2KTH-RcmLFLfG4W0cxA/edit?usp=sharing
 
+### TG4 - Modelos de interação com aplicação de padrões GRASP
+https://docs.google.com/document/d/1phTAetouJ2Qpk7-b32_s5Ds0pn5b3Dw4c5r-wT2bFnk/edit?usp=sharing 
