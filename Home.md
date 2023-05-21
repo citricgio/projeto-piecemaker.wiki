@@ -88,3 +88,7 @@ https://docs.google.com/document/d/1Haaa3cJxHq-_sVXgfMnXWeL-2KTH-RcmLFLfG4W0cxA/
 
 ### TG4 - Modelos de interação com aplicação de padrões GRASP
 https://docs.google.com/document/d/1phTAetouJ2Qpk7-b32_s5Ds0pn5b3Dw4c5r-wT2bFnk/edit?usp=sharing 
+
+### TG5 - Modularização - Diagrama de componentes
+![Diagrama de componentes PieceMaker](https://github.com/citricgio/projeto-piecemaker/assets/111765178/b44ba57f-796b-4c93-adf8-d4b6067171ec)
+
