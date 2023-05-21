@@ -90,5 +90,5 @@ https://docs.google.com/document/d/1Haaa3cJxHq-_sVXgfMnXWeL-2KTH-RcmLFLfG4W0cxA/
 https://docs.google.com/document/d/1phTAetouJ2Qpk7-b32_s5Ds0pn5b3Dw4c5r-wT2bFnk/edit?usp=sharing 
 
 ### TG5 - Modularização - Diagrama de componentes
-![Diagrama de componentes PieceMaker](https://github.com/citricgio/projeto-piecemaker/assets/111765178/b44ba57f-796b-4c93-adf8-d4b6067171ec)
+![Diagrama de componentes PieceMaker](https://github.com/citricgio/projeto-piecemaker/assets/111765178/07746fbf-0b80-4113-9331-fb17c625fa79)
 
