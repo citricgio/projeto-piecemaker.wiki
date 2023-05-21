@@ -94,6 +94,6 @@ https://docs.google.com/document/d/1phTAetouJ2Qpk7-b32_s5Ds0pn5b3Dw4c5r-wT2bFnk/
 Descreva o motivo de um componente estar conectado a outro.
 1. O componente SGBD possui relação com Autenticador, pois ele provê os dados necessários de login e cadastro para que o autenticador possa reconhecer e confirmá-los.
 2. O componente SGBD provê ao componente GerenciadorPublicação os dados necessários para gerar as publicações dos usuários.
-3. O componente GerenciadorPublicação irá prover as informações iniciais para que o componente  GerenciadorPropostas e GerenciadorPedidos realizem suas funções posteriormente, já que também funcionam a partir de publicações. 
+3. O componente GerenciadorPublicação irá prover as informações iniciais para que o componente  GerenciadorPropostas e GerenciadorPedidos realizem suas funções posteriormente, já que propostas e pedidos também são publicações. 
 4. O motivo do componente GerenciadorPublicação estar conectado com o componente InterfacePieceMaker é porque a interface inicial irá mostrar as publicações para o usuário assim que ele abrir o aplicativo, logo ele deve ter acesso aos métodos que o GerenciadorPublicação contém.
 5. O componente GerenciadorPropostas se relaciona com o componente GerenciamentoVenda, pois à partir de uma proposta uma empresa pode efetuar uma venda com o cliente. Além disso, GerenciamentoVenda requer os dados do componente Pagamento para efetuar uma venda
