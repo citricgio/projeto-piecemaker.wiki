@@ -91,4 +91,9 @@ https://docs.google.com/document/d/1phTAetouJ2Qpk7-b32_s5Ds0pn5b3Dw4c5r-wT2bFnk/
 
 ### TG5 - Modularização - Diagrama de componentes
 ![Diagrama de componentes PieceMaker](https://github.com/citricgio/projeto-piecemaker/assets/111765178/07746fbf-0b80-4113-9331-fb17c625fa79)
-
+Descreva o motivo de um componente estar conectado a outro.
+1. O componente SGBD possui relação com Autenticador, pois ele provê os dados necessários de login e cadastro para que o autenticador possa reconhecer e confirmá-los.
+2. O componente SGBD provê ao componente GerenciadorPublicação os dados necessários para apresentar as publicações feitas pelos usuários
+3.
+4. O motivo do componente GerenciadorPublicação estar conectado com o componente InterfacePieceMaker é porque a interface inicial irá mostrar as publicações para o usuário assim que ele abrir o aplicativo, logo ele deve ter acesso aos métodos que o GerenciadorPublicação contém.
+5. O componente GerenciadorPropostas se relaciona com o componente GerenciamentoVenda, pois à partir de uma proposta uma empresa pode efetuar uma venda com o cliente. Além disso, GerenciamentoVenda requer os dados do componente Pagamento para efetuar uma venda
