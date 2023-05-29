@@ -97,3 +97,6 @@ Descreva o motivo de um componente estar conectado a outro.
 3. O componente GerenciadorPublicação irá prover as informações iniciais para que o componente  GerenciadorPropostas e GerenciadorPedidos realizem suas funções posteriormente, já que propostas e pedidos também são publicações. 
 4. O motivo do componente GerenciadorPublicação estar conectado com o componente InterfacePieceMaker é porque a interface inicial irá mostrar as publicações para o usuário assim que ele abrir o aplicativo, logo ele deve ter acesso aos métodos que o GerenciadorPublicação contém.
 5. O componente GerenciadorPropostas se relaciona com o componente GerenciamentoVenda, pois à partir de uma proposta uma empresa pode efetuar uma venda com o cliente. Além disso, GerenciamentoVenda requer os dados do componente Pagamento para efetuar uma venda
+
+### TG6 – Descrição da arquitetura do sistema
+![TG6](https://github.com/citricgio/projeto-piecemaker/assets/111765178/9fdbaa26-9bbc-4f63-8b0e-8e7986e3d490)
